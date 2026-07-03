@@ -1,0 +1,15 @@
+<input type="date" th:field="*{dateInscription}" class="form-control">
+
+<select th:field="*{etudiantId}" class="form-select">
+  <option th:each="e : ${etudiants}"
+          th:value="${e.id}"
+          th:text="${e.nom} + ' ' + ${e.prenom}">
+  </option>
+</select>
+
+<select th:field="*{filiereId}" class="form-select">
+  <option th:each="f : ${filieres}"
+          th:value="${f.id}"
+          th:text="${f.nom}">
+  </option>
+</select>
